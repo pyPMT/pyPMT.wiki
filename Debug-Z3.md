@@ -28,3 +28,11 @@ Some of the useful/mentioned ones are:
 * "set_conflict"
 * "arith" (and variants found in theory_arith*, theory_lra.cpp)
 * "rewriter"
+* "search"
+* "activity_profile* (vsids values, also called "hot bools")
+* "decide_detail"
+* "ackermannize"
+* "pop_scope_detail" (A LOT of info)
+* "context"
+
+Most of them are in `smt_context.cpp`
