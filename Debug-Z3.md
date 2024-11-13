@@ -35,4 +35,5 @@ Some of the useful/mentioned ones are:
 * "pop_scope_detail" (A LOT of info)
 * "context"
 
-Most of them are in `smt_context.cpp`
+Most of them useful ones seem to be in `smt_context.cpp`
+Those use enode definitions `#n := (f #i_1 ... #i_n)`, where `#i_k` is the root of the k-th argument of the enode #n.
